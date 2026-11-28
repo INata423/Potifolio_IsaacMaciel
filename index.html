@@ -182,7 +182,7 @@
 <body>
 
   <header>
-    <p class="subtitle">Olá meu nome é Isaac Natanael, me chame de INata.</p>
+    <p class="subtitle">Olá meu nome é Isaac Natanael, me chame de INata, ou Isaac Maciel se quiser ser mais formal. Creio que esse site nasce do medo inerte a todo o ser humano, o de ser esquecido. Como alguém que convive com a depressão a muito tempo, em verdade te digo, eu não deveria ter ficado vivo tanto tempo. Criei o site para que meus texto estejam em algum lugar onde qualquer um pode acessar.</p>
   </header>
 
   <!-- Navegação Principal -->
@@ -190,6 +190,7 @@
     <button class="tab-btn active" onclick="openTab('atualizações', this)">ATUALIZAÇÕES!</button>
     <button class="tab-btn" onclick="openTab('textos', this)">Textos</button>
     <button class="tab-btn" onclick="openTab('artes', this)">Artes plásticas</button>
+	  <button class="tab-btn" onclick="openTab('personagens', this)">Personagens</button>
     <button class="tab-btn" onclick="openTab('aba3', this)">Ideias com menos forma</button>
   </nav>
 
@@ -325,7 +326,7 @@
 	  <div id="haikais" class="subtab-content active">
       
       <div class="idea-box">
-        <p>*Haikais</p>
+        <div class="idea-box">*Haikais</div>
 	  </div>
 		  <article>
 			  <p class="poem-verse">Com água fervendo
@@ -372,6 +373,21 @@
     </div>
 
   </div>
+
+	<div id="personagens" class="sub-tabcontent">
+		<div class="subnav-tabs">
+			<button class="subtab-btn active" onclick="openSubTab('pindorama', this)">Pindorama</button>
+			<button class="subtab-btn" onclick="openSubTab('..', this)">.</button>
+		</div>
+
+		<div id="pindorama" class="subtab-content active">
+			<div class="idea-box">Não vou explicar esse universo aqui, só os personagens.</div>
+			<h3></h3>
+			<p></p>
+		</div>
+
+		<div id=".." class="subtab-btn">
+		</div>
 
   <!-- ABA 3: IDEIAS COM MENOS FORMA -->
   <div id="aba3" class="tab-content">
